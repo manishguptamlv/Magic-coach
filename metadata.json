@@ -1,0 +1,5 @@
+{
+  "name": "Magic Cards",
+  "description": "Generate creative magic trick descriptions based on daily items and explore a library of popular magic tricks displayed as interactive flip cards.",
+  "requestFramePermissions": []
+}
